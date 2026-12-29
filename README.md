@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.herokuapp.com/?font=Inter&size=48&center=true&vCenter=true&width=700&height=75&color=4493F8&duration=4000&lines=Hi+There!+👋;+I'm+Koji!;Welcome+To+My+Space!" />
 </h1>
 
-<h3 align="center"> Software Engineering student @ 42 Paris 🇫🇷 (AI Specialization)</h3>
+<h3 align="center"> AI Builder Intern @ Micronity 🇯🇵 | 42 Paris (AI Specialization)</h3>
 <div align="center">
   <a href="https://42.fr/" target="_blank">
     <img src="https://img.shields.io/badge/42_Paris-kojwatan-000000?style=for-the-badge&logo=42&logoColor=white" alt="42 Paris" />
@@ -16,11 +16,11 @@
 </div>
 
 <p align="center">
-  🟢 <b>Currently looking for a 6-month AI-related Software Engineer internship in Paris</b> — feel free to reach out at <a href="mailto:k.watanabeft@gmail.com">k.watanabeft@gmail.com</a>
+  💼 <b>Currently interning as an AI Builder at Micronity in Tokyo</b> — feel free to reach out at <a href="mailto:k.watanabeft@gmail.com">k.watanabeft@gmail.com</a>
 </p>
 
 - 🌱 Learning to build RAG and agentic LLM systems — moving from computer vision/classical ML into AI Engineer / product-integration work
-- 🌏 Trained at 42 Tokyo, now at 42 Paris — chasing a global, not just domestic, view of how software companies run
+- 🌏 Trained at 42 Tokyo and 42 Paris — chasing a global, not just domestic, view of how software companies run
 
 ## 🚀 Featured Projects
 
